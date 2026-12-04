@@ -33,16 +33,16 @@ I ship pay-per-call AI video over x402, tools that make multi-agent work legible
 ### Agent tooling
 
 MCP servers and Claude Code skills for multi-LLM workflows.
-**<!--stars-sum:ecosystem-->428+<!--/stars-sum-->** stars across 11 repos.
+**<!--stars-sum:ecosystem-->430+<!--/stars-sum-->** stars across 11 repos.
 
 | Repo | Stars | |
 |---|---:|---|
 | [**tmux-bridge-mcp**](https://github.com/howardpen9/tmux-bridge-mcp) | <!--stars:howardpen9/tmux-bridge-mcp-->110<!--/stars--> | Cross-pane agent comms — Claude / Gemini / Codex / Kimi via tmux |
 | [**hermes-gbrain-bridge**](https://github.com/howardpen9/hermes-gbrain-bridge) | <!--stars:howardpen9/hermes-gbrain-bridge-->70<!--/stars--> | Hermes / OpenClaw memory → markdown for gBrain ingest |
 | [**kimi-code-mcp**](https://github.com/howardpen9/kimi-code-mcp) | <!--stars:howardpen9/kimi-code-mcp-->63<!--/stars--> | Claude Code × Kimi (256K) — bulk codebase analysis, ~90% token cut |
-| [**awesome-ai-api-proxy**](https://github.com/howardpen9/awesome-ai-api-proxy) | <!--stars:howardpen9/awesome-ai-api-proxy-->132<!--/stars--> | Weekly price map across LLM gateways — one key, every model |
+| [**awesome-ai-api-proxy**](https://github.com/howardpen9/awesome-ai-api-proxy) | <!--stars:howardpen9/awesome-ai-api-proxy-->133<!--/stars--> | Weekly price map across LLM gateways — one key, every model |
 | [**cc-inspect**](https://github.com/howardpen9/cc-inspect) | <!--stars:howardpen9/cc-inspect-->17<!--/stars--> | Browser dashboard for skills, plugins, MCP servers, hooks |
-| [**grok-mcp**](https://github.com/howardpen9/grok-mcp) | <!--stars:howardpen9/grok-mcp-->12<!--/stars--> | xAI Grok as peer reviewer / adversary / second opinion |
+| [**grok-mcp**](https://github.com/howardpen9/grok-mcp) | <!--stars:howardpen9/grok-mcp-->13<!--/stars--> | xAI Grok as peer reviewer / adversary / second opinion |
 
 <details>
 <summary>More agent tooling</summary>
@@ -61,13 +61,13 @@ MCP servers and Claude Code skills for multi-LLM workflows.
 
 ### Earlier — TON contracts
 
-**<!--stars-sum:ton-->281+<!--/stars-sum-->** stars on three Tact templates: [NFT](https://github.com/howardpen9/nft-template-in-tact) · [Jetton](https://github.com/howardpen9/jetton-implementation-in-tact) · [Staking](https://github.com/howardpen9/staking-in-tact)
+**<!--stars-sum:ton-->279+<!--/stars-sum-->** stars on three Tact templates: [NFT](https://github.com/howardpen9/nft-template-in-tact) · [Jetton](https://github.com/howardpen9/jetton-implementation-in-tact) · [Staking](https://github.com/howardpen9/staking-in-tact)
 
 | Repo | Stars |
 |---|---:|
 | [**nft-template-in-tact**](https://github.com/howardpen9/nft-template-in-tact) | <!--stars:howardpen9/nft-template-in-tact-->128<!--/stars--> |
-| [**jetton-implementation-in-tact**](https://github.com/howardpen9/jetton-implementation-in-tact) | <!--stars:howardpen9/jetton-implementation-in-tact-->117<!--/stars--> |
-| [**staking-in-tact**](https://github.com/howardpen9/staking-in-tact) | <!--stars:howardpen9/staking-in-tact-->36<!--/stars--> |
+| [**jetton-implementation-in-tact**](https://github.com/howardpen9/jetton-implementation-in-tact) | <!--stars:howardpen9/jetton-implementation-in-tact-->116<!--/stars--> |
+| [**staking-in-tact**](https://github.com/howardpen9/staking-in-tact) | <!--stars:howardpen9/staking-in-tact-->35<!--/stars--> |
 
 ---
 
@@ -95,11 +95,11 @@ MCP servers and Claude Code skills for multi-LLM workflows.
 
 | Repository | Stars | |
 |:---|---:|:---|
-| [**anthropics/skills**](https://github.com/anthropics/skills) | <!--stars:anthropics/skills format=k-->203.7k<!--/stars--> | Agent Skills |
+| [**anthropics/skills**](https://github.com/anthropics/skills) | <!--stars:anthropics/skills format=k-->204.1k<!--/stars--> | Agent Skills |
 | [**punkpeye/awesome-mcp-servers**](https://github.com/punkpeye/awesome-mcp-servers) | <!--stars:punkpeye/awesome-mcp-servers format=k-->98.8k<!--/stars--> | MCP server index |
 | [**googleworkspace/cli**](https://github.com/googleworkspace/cli) | <!--stars:googleworkspace/cli format=k-->32.6k<!--/stars--> | Workspace CLI |
 | [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | <!--stars:QwenLM/qwen-code format=k-->31.1k<!--/stars--> | Terminal AI agent |
-| [**promptfoo/promptfoo**](https://github.com/promptfoo/promptfoo) | <!--stars:promptfoo/promptfoo format=k-->27.9k<!--/stars--> | Prompt / agent eval |
+| [**promptfoo/promptfoo**](https://github.com/promptfoo/promptfoo) | <!--stars:promptfoo/promptfoo format=k-->28k<!--/stars--> | Prompt / agent eval |
 | [**slopus/happy**](https://github.com/slopus/happy) | <!--stars:slopus/happy format=k-->25k<!--/stars--> | Mobile + web for Codex / Claude |
 | [**BeehiveInnovations/pal-mcp-server**](https://github.com/BeehiveInnovations/pal-mcp-server) | <!--stars:BeehiveInnovations/pal-mcp-server format=k-->11.9k<!--/stars--> | Multi-provider AI MCP |
 | [**nearai/ironclaw**](https://github.com/nearai/ironclaw) | <!--stars:nearai/ironclaw format=k-->12.7k<!--/stars--> | Privacy-focused OpenClaw in Rust |
