@@ -32,13 +32,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/howardpen9/howardpen9/main/profile-summary-card-output/highcontrast/4-productive-time.svg)
-```
-
-    
